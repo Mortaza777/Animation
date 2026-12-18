@@ -11,7 +11,7 @@ export default function App() {
 
   return (
     <main className="fixed inset-0 overflow-hidden bg-night">
-      <h1 className="sr-only">I’m Sorry ❤️</h1>
+      <h1 className="sr-only">Animation</h1>
       <canvas ref={canvasRef} className="block h-full w-full touch-none" aria-hidden="true" />
     </main>
   );
